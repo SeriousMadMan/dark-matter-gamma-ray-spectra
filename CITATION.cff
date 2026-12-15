@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research code or dataset, please cite this repository."
+title: "Weak radiation effects on gamma-ray spectra from dark matter annihilation: analysis data and code"
+authors:
+  - family-names: "Meza Chigne"
+    given-names: "Orlando Fabian"
+    orcid: "https://orcid.org/0000-0002-3722-031X"
+  - family-names: "Rivera Gambini"
+    given-names: "Guillermo Gerardo"
+    orcid: "https://orcid.org/0000-0002-9381-7049"
+version: "1.0.0"
