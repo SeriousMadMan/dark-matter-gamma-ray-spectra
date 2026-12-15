@@ -1,0 +1,34 @@
+{
+  "channel": "ww",
+  "mode": "ON",
+  "file": "pppc_ww_1TeV/Events/run_05/tag_1_pythia8_events.hepmc.gz",
+  "expected": 200000,
+  "events": 200000,
+  "end_marker": true,
+  "nominal_weight_min": 0.90833,
+  "nominal_weight_max": 0.90833,
+  "weight_lengths": [
+    1
+  ],
+  "missing_weights": 0,
+  "nonpositive_weights": 0,
+  "variable_weights": 0,
+  "mean_final_energy": 1999.9999999758527,
+  "rms_relative_energy_error": 4.6556697675530715e-09,
+  "max_relative_energy_error": 2.0661126166032772e-06,
+  "events_energy_error_gt_1e_5": 0,
+  "underflow": {
+    "gamma": 125529,
+    "ep": 39,
+    "pbar": 0,
+    "nu": 655,
+    "nubar": 686
+  },
+  "overflow": {
+    "gamma": 0,
+    "ep": 0,
+    "pbar": 0,
+    "nu": 0,
+    "nubar": 0
+  }
+}
