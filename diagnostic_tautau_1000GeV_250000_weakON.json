@@ -1,0 +1,34 @@
+{
+  "channel": "tautau",
+  "mode": "ON",
+  "file": "pppc_tautau_1TeV/Events/run_05/tag_2_pythia8_events.hepmc.gz",
+  "expected": 250000,
+  "events": 250000,
+  "end_marker": true,
+  "nominal_weight_min": 0.026557200000000003,
+  "nominal_weight_max": 0.026557200000000003,
+  "weight_lengths": [
+    1
+  ],
+  "missing_weights": 0,
+  "nonpositive_weights": 0,
+  "variable_weights": 0,
+  "mean_final_energy": 2000.0000000226128,
+  "rms_relative_energy_error": 5.784315777557918e-09,
+  "max_relative_energy_error": 2.8512276459196073e-06,
+  "events_energy_error_gt_1e_5": 0,
+  "underflow": {
+    "gamma": 2585,
+    "ep": 19,
+    "pbar": 0,
+    "nu": 29,
+    "nubar": 39
+  },
+  "overflow": {
+    "gamma": 0,
+    "ep": 0,
+    "pbar": 0,
+    "nu": 0,
+    "nubar": 0
+  }
+}
